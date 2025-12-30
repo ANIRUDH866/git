@@ -6,6 +6,6 @@ int Sum(int a,int b)
 }
 int main()
 {
-    cout<<Sum(10,20);
+    cout<<"the sum is :"<<Sum(10,20);
     return 0;
 }
